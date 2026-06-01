@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    // Google OAuth (Sanctum social login — design 6.1 /auth/google).
+    'google' => [
+        'client_id' => env('GOOGLE_CLIENT_ID'),
+        'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+    ],
+
 ];

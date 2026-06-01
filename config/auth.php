@@ -42,6 +42,14 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+
+        // Token-based guard for the mobile API + WebSocket (Reverb) auth.
+        // Sanctum also registers this guard at runtime, but declaring it here
+        // makes `auth:sanctum` explicit and lets us bind the user provider.
+        'sanctum' => [
+            'driver' => 'sanctum',
+            'provider' => 'users',
+        ],
     ],
 
     /*
